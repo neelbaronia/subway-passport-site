@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subway Passport — Collect every NYC subway station</title>
+<meta name="description" content="Collect a one-of-a-kind stamp at every one of the 496 NYC subway stations. Works offline, syncs across your devices, no sign-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Oswald:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{ --navy:#06224f; --gold:#c8a24a; }
+  *{box-sizing:border-box}
+  body{margin:0; font-family:'Oswald',system-ui,sans-serif; color:#e9e0cd; line-height:1.6;
+    background:linear-gradient(160deg,#0a1730,#06122a); -webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px; margin:0 auto; padding:0 24px}
+  header{text-align:center; padding:84px 0 50px}
+  .seal{width:122px;height:122px;border-radius:50%;margin:0 auto 24px;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(circle at 50% 40%,#fff8ea,#efe2c6); border:4px solid var(--gold);
+    box-shadow:0 0 0 6px rgba(200,162,74,.18)}
+  .seal b{font-family:'DM Serif Display',serif; color:var(--navy); font-size:38px; letter-spacing:1px}
+  header h1{font-family:'DM Serif Display',serif; font-weight:400; font-size:44px; margin:0 0 10px; color:var(--gold)}
+  header p.lead{color:#b9c6d6; font-weight:300; font-size:19px; max-width:520px; margin:0 auto}
+  .badge{display:inline-block; margin-top:28px; padding:12px 24px; border:1px solid var(--gold);
+    border-radius:10px; color:var(--gold); text-decoration:none; letter-spacing:1.5px; text-transform:uppercase; font-size:13px}
+  .badge:hover{background:var(--gold); color:#1a1206}
+  section{padding:40px 0; border-top:1px solid rgba(200,162,74,.18)}
+  h2{font-family:'DM Serif Display',serif; font-weight:400; color:var(--gold); font-size:27px; margin:0 0 16px}
+  h3{font-family:'DM Serif Display',serif; font-weight:400; color:#f1e8d4; font-size:21px; margin:26px 0 8px}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px}
+  .card h4{margin:0 0 5px; font-weight:500; font-size:17px; color:#f1e8d4}
+  .card p{margin:0; color:#aebbcc; font-weight:300; font-size:15px}
+  p,li{color:#cdd7e3; font-weight:300}
+  strong{color:#f1e8d4; font-weight:500}
+  ul{padding-left:22px}
+  a{color:var(--gold)}
+  .support a.mail{font-size:20px; font-weight:400}
+  .date{color:#7e8ea1; font-size:14px; margin:-6px 0 18px}
+  footer{text-align:center; padding:46px 0 70px; color:#6f8197; font-size:13px; font-weight:300}
+  footer a{color:#9fb0c4}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="seal"><b>MTA</b></div>
+    <h1>Subway Passport</h1>
+    <p class="lead">Collect a one-of-a-kind stamp at every one of the 496 New York City subway stations.</p>
+    <!-- Replace # with your App Store link once live -->
+    <a class="badge" href="#">Download on the App Store</a>
+  </header>
+
+  <section>
+    <h2>What it is</h2>
+    <div class="grid">
+      <div class="card"><h4>Check in &amp; get stamped</h4><p>Pull up to a station, check in, and watch a unique Art Deco stamp land in your passport.</p></div>
+      <div class="card"><h4>Every station is unique</h4><p>All 496 stops, each with its own hand-styled stamp — from Coney Island to Grand Central.</p></div>
+      <div class="card"><h4>Works offline</h4><p>No signal underground? No problem. Every station lives on your phone.</p></div>
+      <div class="card"><h4>Climb the leaderboard</h4><p>Rank yourself globally and borough-by-borough. Share your stamps to your story.</p></div>
+      <div class="card"><h4>Syncs across devices</h4><p>Your collection follows you via iCloud — no account, no password, no sign-up.</p></div>
+      <div class="card"><h4>Earn badges</h4><p>37 achievements, from First Stamp to Borough Master.</p></div>
+    </div>
+  </section>
+
+  <section class="support" id="support">
+    <h2>Support</h2>
+    <p>Questions, bugs, or a stuck stamp? We'd love to hear from you.</p>
+    <p><a class="mail" href="mailto:nbaronia@gmail.com">nbaronia@gmail.com</a></p>
+    <p style="font-size:14px;color:#9fb0c4">We typically reply within a couple of days.</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <div class="date">Last updated: June 16, 2026</div>
+    <p>Subway Passport ("the app") is built to keep your data yours. This policy explains what the app accesses, why, and where it goes.</p>
+
+    <h3>The short version</h3>
+    <ul>
+      <li>No accounts, no passwords, no ads, no third-party trackers, no analytics SDKs.</li>
+      <li>Your collection lives on your device and (optionally) in your own iCloud.</li>
+      <li>We never sell or share your data.</li>
+    </ul>
+
+    <h3>What the app accesses</h3>
+    <p><strong>Location.</strong> When you check in, the app uses your device location to verify you're within range of a station (about 150&nbsp;m). Location is used on-device for that check, and the coordinates of a stamped station are stored with that stamp in your own collection. The app does not stream your location anywhere and does not track you in the background.</p>
+    <p><strong>Camera &amp; Photos.</strong> If you choose to attach a photo to a check-in, the app uses the camera to take it. Check-in photos are stored in your app's private storage and, if iCloud sync is on, in your private iCloud database. Photos are never uploaded to us or any third party.</p>
+    <p><strong>iCloud (Apple CloudKit).</strong> If you're signed into iCloud, your collection (stamps, badges, profile, and check-in photos) syncs through your <strong>private</strong> iCloud database so it follows you across your devices and survives reinstalling the app. This uses Apple's iCloud and is governed by Apple's privacy policy. We have no access to your private iCloud data.</p>
+    <p><strong>Leaderboard (opt-in).</strong> The leaderboard is off until you explicitly join. When you join, the app publishes a single row to a shared iCloud database containing only: the username you chose, your number of stations visited, and your per-borough counts. This is visible to other players. You can leave the leaderboard at any time from the Profile screen. Don't put personal information in your username.</p>
+
+    <h3>What we do NOT collect</h3>
+    <ul>
+      <li>No name, email, phone number, or contacts.</li>
+      <li>No advertising identifiers; no ad networks.</li>
+      <li>No third-party analytics, crash, or usage SDKs.</li>
+    </ul>
+
+    <h3>Data retention &amp; deletion</h3>
+    <p>Everything is on your device and in your iCloud. Use <strong>Profile → Reset all data</strong> to erase every stamp, badge, and photo from the device. To remove synced data, sign out of iCloud or delete the app's data from iCloud settings. To remove your leaderboard row, contact us at the email above.</p>
+
+    <h3>Children</h3>
+    <p>The app is rated 4+ and collects no personal information. It is not directed at children under 13 for the purpose of collecting personal data.</p>
+
+    <h3>Changes</h3>
+    <p>We may update this policy; the "Last updated" date will change accordingly.</p>
+
+    <h3>Contact</h3>
+    <p>Questions or requests: <a href="mailto:nbaronia@gmail.com">nbaronia@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    © 2026 Subway Passport &nbsp;·&nbsp; <a href="#privacy">Privacy</a> &nbsp;·&nbsp; <a href="#support">Support</a><br>
+    <span style="font-size:11px">Not affiliated with or endorsed by the Metropolitan Transportation Authority (MTA).</span>
+  </footer>
+</div>
+</body>
+</html>
